@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "date": "2024-01-01",
+    "category": "Electronics",
+    "value": 120,
+    "region": "South"
+  },
+  {
+    "id": 2,
+    "date": "2024-01-02",
+    "category": "Electronics",
+    "value": 150,
+    "region": "North"
+  },
+  {
+    "id": 3,
+    "date": "2024-01-03",
+    "category": "Books",
+    "value": 80,
+    "region": "East"
+  },
+  {
+    "id": 4,
+    "date": "2024-01-04",
+    "category": "Books",
+    "value": 95,
+    "region": "West"
+  },
+  {
+    "id": 5,
+    "date": "2024-01-05",
+    "category": "Clothing",
+    "value": 200,
+    "region": "South"
+  },
+  {
+    "id": 6,
+    "date": "2024-01-06",
+    "category": "Clothing",
+    "value": 180,
+    "region": "North"
+  },
+  {
+    "id": 7,
+    "date": "2024-01-07",
+    "category": "Electronics",
+    "value": 170,
+    "region": "East"
+  },
+  {
+    "id": 8,
+    "date": "2024-01-08",
+    "category": "Books",
+    "value": 110,
+    "region": "South"
+  },
+  {
+    "id": 9,
+    "date": "2024-01-09",
+    "category": "Clothing",
+    "value": 220,
+    "region": "West"
+  },
+  {
+    "id": 10,
+    "date": "2024-01-10",
+    "category": "Electronics",
+    "value": 190,
+    "region": "North"
+  }
+]
